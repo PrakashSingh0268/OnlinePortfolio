@@ -9,8 +9,6 @@ Portfolio site for Prakash Singh — AI Quality Engineer & SDET II.
 You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
 npm i
 npm run dev
 ```
@@ -19,20 +17,17 @@ Local dev serves from `/`. Production builds for GitHub Pages use the `/OnlinePo
 
 ## Deploy to GitHub Pages
 
-This repo is set up for the project site
-[prakashsingh0268.github.io/OnlinePortfolio](https://prakashsingh0268.github.io/OnlinePortfolio/).
+### One-time setup (required)
 
-1. Push this project to a GitHub repo named **`OnlinePortfolio`** (under `prakashsingh0268`).
-2. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Push to `main` (or `master`), or run the **Deploy to GitHub Pages** workflow manually.
+1. Open [repo Settings → Pages](https://github.com/PrakashSingh0268/OnlinePortfolio/settings/pages)
+2. Under **Build and deployment → Source**, choose **Deploy from a branch**
+3. Branch: **`gh-pages`** / folder: **`/ (root)`** → **Save**
 
-Build command used by CI:
+After that, every push to `main` rebuilds and updates the `gh-pages` branch.
 
 ```sh
 npm run build:gh-pages
 ```
-
-Static files are published from `.output/public` (includes `index.html`, `404.html` for client routing, and `.nojekyll`).
 
 ## Built with
 
