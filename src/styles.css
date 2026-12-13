@@ -41,62 +41,47 @@
 }
 
 :root {
-  --radius: 0.875rem;
-  --background: oklch(0.995 0.002 260);
-  --foreground: oklch(0.18 0.03 265);
-  --surface: oklch(0.985 0.004 260);
-  --surface-muted: oklch(0.972 0.006 260);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.18 0.03 265);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.18 0.03 265);
+  color-scheme: dark;
+  --radius: 0.75rem;
+  --background: oklch(0.145 0.006 265);
+  --foreground: oklch(0.96 0.004 95);
+  --surface: oklch(0.185 0.006 265);
+  --surface-muted: oklch(0.21 0.006 265);
+  --card: oklch(0.175 0.006 265);
+  --card-foreground: oklch(0.96 0.004 95);
+  --popover: oklch(0.175 0.006 265);
+  --popover-foreground: oklch(0.96 0.004 95);
 
-  --primary: oklch(0.52 0.22 285);        /* indigo #4F46E5-ish */
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.55 0.24 305);      /* violet #7C3AED */
-  --secondary-foreground: oklch(0.99 0 0);
-  --accent: oklch(0.75 0.14 205);         /* cyan */
-  --accent-foreground: oklch(0.18 0.03 265);
-  --success: oklch(0.72 0.17 155);
+  --primary: oklch(0.82 0.04 85);
+  --primary-foreground: oklch(0.16 0.01 85);
+  --secondary: oklch(0.24 0.006 265);
+  --secondary-foreground: oklch(0.96 0.004 95);
+  --accent: oklch(0.24 0.006 265);
+  --accent-foreground: oklch(0.96 0.004 95);
+  --success: oklch(0.74 0.08 155);
 
-  --muted: oklch(0.96 0.006 260);
-  --muted-foreground: oklch(0.5 0.02 265);
-  --destructive: oklch(0.6 0.24 27);
+  --muted: oklch(0.22 0.006 265);
+  --muted-foreground: oklch(0.72 0.012 80);
+  --destructive: oklch(0.65 0.16 25);
 
-  --border: oklch(0.92 0.008 260);
-  --border-strong: oklch(0.86 0.012 260);
-  --input: oklch(0.92 0.008 260);
-  --ring: oklch(0.52 0.22 285 / 0.4);
+  --border: oklch(1 0 0 / 10%);
+  --border-strong: oklch(1 0 0 / 18%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.82 0.04 85 / 0.8);
 
-  --gradient-primary: linear-gradient(135deg, oklch(0.52 0.22 285), oklch(0.55 0.24 305));
-  --gradient-soft: linear-gradient(180deg, oklch(0.985 0.004 260), oklch(1 0 0));
-  --gradient-mesh: radial-gradient(1200px 500px at 10% -10%, oklch(0.52 0.22 285 / 0.14), transparent 60%),
-                   radial-gradient(900px 400px at 100% 0%, oklch(0.75 0.14 205 / 0.12), transparent 60%);
+  --gradient-primary: linear-gradient(135deg, oklch(0.96 0.004 95), oklch(0.82 0.04 85));
+  --gradient-soft: none;
+  --gradient-mesh: none;
 
-  --shadow-xs: 0 1px 2px oklch(0.2 0.03 265 / 0.04);
-  --shadow-sm: 0 1px 2px oklch(0.2 0.03 265 / 0.04), 0 1px 3px oklch(0.2 0.03 265 / 0.06);
-  --shadow-md: 0 4px 12px oklch(0.2 0.03 265 / 0.06), 0 2px 4px oklch(0.2 0.03 265 / 0.04);
-  --shadow-lg: 0 20px 40px -12px oklch(0.2 0.03 265 / 0.12);
-  --shadow-glow: 0 20px 60px -20px oklch(0.52 0.22 285 / 0.45);
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-glow: none;
 }
 
 .dark {
-  --background: oklch(0.14 0.02 265);
-  --foreground: oklch(0.98 0 0);
-  --surface: oklch(0.17 0.02 265);
-  --surface-muted: oklch(0.2 0.02 265);
-  --card: oklch(0.18 0.02 265);
-  --card-foreground: oklch(0.98 0 0);
-  --popover: oklch(0.18 0.02 265);
-  --popover-foreground: oklch(0.98 0 0);
-  --primary: oklch(0.72 0.18 285);
-  --primary-foreground: oklch(0.14 0.02 265);
-  --muted: oklch(0.22 0.02 265);
-  --muted-foreground: oklch(0.7 0.02 265);
-  --border: oklch(1 0 0 / 8%);
-  --border-strong: oklch(1 0 0 / 14%);
-  --input: oklch(1 0 0 / 10%);
-  --ring: oklch(0.72 0.18 285 / 0.5);
+  color-scheme: dark;
 }
 
 @layer base {
@@ -106,6 +91,12 @@
   html {
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    background-color: var(--color-background);
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
   }
   body {
     background-color: var(--color-background);
@@ -118,12 +109,12 @@
     letter-spacing: -0.02em;
   }
   ::selection {
-    background: oklch(0.52 0.22 285 / 0.2);
+    background: oklch(0.82 0.04 85 / 0.28);
   }
 }
 
 @utility container-page {
-  max-width: 1200px;
+  max-width: 1080px;
   margin-inline: auto;
   padding-inline: 1.5rem;
 }

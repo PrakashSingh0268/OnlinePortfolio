@@ -1,6 +1,6 @@
-# AI Quality Hub
+# Prakash Singh — SDET | AI Quality Engineer
 
-Portfolio site for Prakash Singh — AI Quality Engineer & SDET II.
+Portfolio for Prakash Singh, SDET and AI Quality Engineer.
 
 **Live site:** [https://prakashsingh0268.github.io/OnlinePortfolio/](https://prakashsingh0268.github.io/OnlinePortfolio/)
 

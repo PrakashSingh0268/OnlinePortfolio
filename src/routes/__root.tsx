@@ -75,20 +75,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Prakash Singh — AI Quality Engineer & SDET II" },
+      { title: "Prakash Singh — SDET | AI Quality Engineer" },
       {
         name: "description",
         content:
-          "Prakash Singh is an AI Quality Engineer building reliable automation frameworks and evaluating AI systems with Playwright, DeepEval, Voice AI testing, MCP, and modern engineering practices.",
+          "Prakash Singh, SDET and AI Quality Engineer. Test automation, software quality, and AI response evaluation.",
       },
+      { name: "theme-color", content: "#121216" },
       { name: "author", content: "Prakash Singh" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: SITE_URL },
-      { property: "og:title", content: "Prakash Singh — AI Quality Engineer" },
+      { property: "og:title", content: "Prakash Singh — SDET | AI Quality Engineer" },
       {
         property: "og:description",
-        content:
-          "Testing the future of AI — automation frameworks, LLM evaluation, and voice agent testing.",
+        content: "Test automation, software quality, and AI response evaluation.",
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
