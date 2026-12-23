@@ -9,12 +9,12 @@ export const profile = {
   email: "prakashsinghsdet@gmail.com",
   phones: {
     india: "+91 8249530072",
-    usca: "+1 587 813 4608",
+    usca: "+1 587 813 4607",
   },
   links: {
     email: "mailto:prakashsinghsdet@gmail.com",
     phoneIndia: "tel:+918249530072",
-    phoneUsCa: "tel:+15878134608",
+    phoneUsCa: "tel:+15878134607",
     linkedin: "https://www.linkedin.com/in/prakash-singh-023034351/",
     github: "https://github.com/PrakashSingh0268",
     portfolio: "https://prakashsingh0268.github.io/OnlinePortfolio/",
